@@ -1,0 +1,37 @@
+name = "news-scraper"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# KV namespace for caching
+[[kv_namespaces]]
+binding = "CACHE"
+id = "2520afef0c72481fb58f5f0fa3939b30"
+
+# Environment variables
+[vars]
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+CACHE_TTL = "600"
+
+# Production environment
+[env.production]
+name = "news-scraper-production"
+
+# Dev environment
+[env.dev]
+name = "news-scraper-dev"
+
+[observability]
+enabled = false
+head_sampling_rate = 1
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+persist = true
+invocation_logs = true
+
+[observability.traces]
+enabled = false
+persist = true
+head_sampling_rate = 1

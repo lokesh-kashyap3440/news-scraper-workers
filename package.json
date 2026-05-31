@@ -1,0 +1,28 @@
+{
+  "name": "news-scraper-cf-workers",
+  "version": "1.0.0",
+  "description": "Cloudflare Workers API for scraping news from HackerNews, Google News, Reddit, and tech blogs",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "wrangler deploy --dry-run --outdir=dist"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "news",
+    "scraper",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240512.0",
+    "typescript": "^5.4.0",
+    "wrangler": "^4.95.0"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "xml2js": "^0.6.2"
+  }
+}
